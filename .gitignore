@@ -1,0 +1,81 @@
+#Build folders
+**/bin/**
+**/obj/**
+**/node_modules/**
+**/publish/**
+
+#unique Files & Folders
+Products/SCM/Common/SLS.SCM.Workflow/Engine/
+Products/SCM/Common/SLS.SCM.Workflow/Server/
+CopyToDeploy/x64/WinSCP.exe
+
+# User Files
+**/*.rsuser
+**/*.suo
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+**/*.userprefs
+
+# Visual Studio
+**/.vs/
+
+# Build Logs and Temp Files
+**/*.binlog
+**/temp/**
+*.log
+
+# .NET Core
+**/project.lock.json
+**/project.fragment.lock.json
+**/artifacts/
+*.SCC
+
+# Binaries and Executables
+/Binaries/x64/ASCIICodeGenerator.exe
+/Binaries/x64/ASCIIMappingEditor.exe
+/Binaries/x64/Fortras.Editor.exe
+/Binaries/x64/SLS.FrameWork.CompatibilityNet48.ReportsImporter.exe
+/Binaries/x64/SLS.FrameWork.Fortras.Editor.exe
+/Binaries/CompatibilityNet48/SLS.FrameWork.CompatibilityNet48.ReportsImporter.exe
+
+# Framework and Database
+**/.dtbcache.v2
+FrameWork/SLS.FrameWork.Database/SLS.Framework.MiddleTier/SLS.Framework.MiddleTier.xml
+
+# Development Tools
+/.vscode
+
+# Revision Control
+Revision.txt
+
+# Blazor App Generated Files
+**/SLS.SCM.App.Blazor.Elements/wwwroot/css/site.css
+**/SLS.SCM.App.Blazor.Elements/wwwroot/css/site.min.css
+
+# API Logs and Configs
+Products/SCM/Common/SLS.SCM.API/Api/SMTPLogger.txt
+/Products/SCM/Common/SLS.SCM.API/Api/logs/trace.db
+/Products/SCM/Common/SLS.SCM.API/Api/Dockerfile
+/Products/SCM/Common/SLS.SCM.API/.dockerignore
+
+# Publish and Deploy Folders
+/Products/SCM/Programs/SLS.SCM.App.Maui/publish
+/Interfaces/SCM/Programs/SLS.SCM.Transport/Mapcache
+/Binaries/CompatibilityNet48/SLS.FrameWork.CompatibilityNet48.ReportsImporter.exe
+FrameWork/SLS.FrameWork.Database/SLS.Framework.MiddleTier/SLS.Framework.MiddleTier.xml
+FrameWork/SLS.FrameWork.Database/SLS.Framework.MiddleTier/SLS.Framework.MiddleTier.xml
+/CopyToDeploy/x64/de
+/appsettings.json
+/Products/SCM/Common/SLS.SCM.API/Api/logs/metrics.txt
+/Products/SCM/Programs/SLS.SCM.Interfaces.Financial/BusinessClasses.Fibu.Diamant/ExportVoucher.cs
+/Projects/SIS.Web.API.Prototyp/Server/Hangfire.db-shm
+/Projects/SIS.Web.API.Prototyp/Server/Hangfire.db-wal
+/Projects/SIS.Web.API.Prototyp/Server/Hangfire.db
+Versiontext.txt 
+/FrameWork/SLS.FrameWork.GUI/SLS.FrameWork.Controls.SharedImages/Images/office
+/Products/SCM/Common/SLS.SCM.API/ApiDashboard/ApiDashboard/logs/ApiDashboard_Lindner.Neu.trace.db
+/Products/SCM/Common/SLS.SCM.API/ApiDashboard/ApiDashboard/logs/metrics.txt
+/Products/SCM/Common/SLS.SCM.API/ApiDashboard/ApiDashboard/logs/ApiDashboard_Jack.Neu.trace.db
+/.github/agents
+/.github/instructions
